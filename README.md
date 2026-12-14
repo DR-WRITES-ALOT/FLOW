@@ -18,7 +18,8 @@ Follow these steps to set up and run the project locally.
 
 ### Prerequisites
 
-Ensure you have Node.js (version 20 or later recommended) and npm installed.
+Ensure you have Node.js (version 20 or later recommended) and cp .env.example .env
+npm cied.
 
 ### Installation
 
@@ -47,6 +48,15 @@ npm run dev
 ```
 
 Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+
+## Try a disruption and recovery
+
+1. Start the app with the seeded local database and open the dashboard.
+2. Start a simulated journey, inject a delay, and check the resulting connection status.
+3. Open the recovery view and compare the proposed fallback.
+4. Use the demo reset to return to the synthetic baseline before another run.
+
+The local database and environment file are ignored. Use the seed command to recreate demo data on a clean clone.
 
 ## Tech Stack
 
