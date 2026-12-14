@@ -33,7 +33,9 @@ yarn-error.log*
 .env.development.local
 .env.test.local
 .env.production.local
-# Notice: .env is intentionally NOT ignored because we are tracking it for the Hackathon Demo
+.env
+.env.*
+!.env.example
 
 # vercel
 .vercel
@@ -62,6 +64,8 @@ skills-lock.json
 *.db
 *.db-journal
 
-# Exception: Demo SQLite databases are tracked
-!dev.db
-!prisma/dev.db
+*.db-wal
+*.db-shm
+/auth
+/auth-wal
+/auth-shm
